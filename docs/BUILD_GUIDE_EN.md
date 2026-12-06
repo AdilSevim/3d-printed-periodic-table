@@ -53,3 +53,22 @@ Cut planes are positioned at `X = 155.0, 335.0, 515.0 mm` (`4 + 5 + 5 + 4` colum
 2. Lock Row `A` (`A1` → `A2` → `A3` → `A4`) and Row `B` (`B1` → `B2` → `B3` → `B4`) independently on a flat surface using vertical pressure.
 3. Join the completed Row `A` subassembly into Row `B` along the `Y = 195.0 mm` horizontal dovetail seam.
 4. Populate all 90 pedestals with their corresponding element caps using `docs/ELEMENT_HEIGHTS_AND_SPECS.csv` as the placement reference.
+
+---
+
+## 4. Lanthanides & Actinides Editions (Editions 2 & 3)
+
+### Edition 2 — Standalone 30-Slot f-Block Tray (`562.0 × 130.0 mm`)
+- **Directory:** `stl/fblock_standalone_en/` (and `fblock_standalone_tr/`)
+- **3-Piece Interlocking Split (`<= 200 × 200 mm`):**
+  - `F1` (`La–Pm`, `Ac–Np`): `195.2 × 130.0 × 23.2 mm` (Male Right)
+  - `F2` (`Sm–Dy`, `Pu–Cf`): `184.1 × 130.0 × 22.3 mm` (Female Left, Male Right)
+  - `F3` (`Ho–Lu`, `Es–Lr`): `190.9 × 130.0 × 21.8 mm` (Female Left)
+- **Multi-color tip:** Swap filament at `Z = 2.60 mm` to highlight the raised `LANTHANIDES (57-71) · ACTINIDES (89-103)` strip.
+
+### Edition 3 — Integrated 120-Slot Chassis (`670.0 × 458.0 mm`)
+- **Directory:** `stl/base_integrated_en/` (and `base_integrated_tr/`)
+- **11-Piece Brick-Bonded Interlocking Split (`<= 200 × 200 mm`):**
+  - `A1`–`A4` and `B1`–`B4` form the `670.0 × 344.0 mm` main chassis (`B1`–`B4` include Female sockets along `Y = 0`).
+  - `C1` (`194.9 × 118.2 mm`, Male Top / Female Right), `C2` (`188.4 × 118.2 mm`, Male Top, Left & Right keystone), and `C3` (`194.9 × 118.2 mm`, Male Top / Female Left) lock underneath Row `B`, bridging across `B1|B2`, `B2|B3`, and `B3|B4` for maximum structural stiffness.
+  - Reference `docs/FBLOCK_HEIGHTS_AND_SPECS.csv` for exact Lanthanide and Actinide pedestal coordinates and heights (`21.2 – 23.1 mm`).

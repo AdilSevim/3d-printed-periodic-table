@@ -29,12 +29,12 @@ A precision-engineered, modular 3D Periodic Table where vertical height encodes 
 
 Designed from a unified datum system for support-free FDM printing on standard **200 x 200 mm** and **210 x 210 mm** build plates.
 
-### Included Files (140 Watertight Binary STLs)
+### Included Files (172 Watertight Binary STLs — Three Chassis Editions)
 - **118 Individual Element Caps (`001_H` – `118_Og`):** `30.0 x 40.0 x 8.0 mm`, `R 2.5 mm` corners, `1.0 mm` recessed Arial Bold typography, pre-oriented face-down (`Z = 0`) for a clean PEI plate finish.
-- **4 Lanthanide & Actinide Placeholders:** Both `La-Lu / Ac-Lr` and `* / **` conventions included for the 18-column main chassis.
-- **English (`PERIODIC TABLE`) & Turkish (`PERİYODİK TABLO`) Chassis Editions:**
-  - Full single-piece chassis (`670.0 x 344.0 x 30.0 mm`)
-  - 8-piece interlocking chassis (`A1`–`B4`, max bounding box `184.1 x 194.9 mm`)
+- **4 Lanthanide & Actinide Placeholders:** Both `La-Lu / Ac-Lr` and `* / **` conventions included.
+- **Edition 1 — Compact 90-Slot Chassis (EN & TR):** `670.0 x 344.0 mm` full STL + 8-piece interlocking set (`A1`–`B4`, max `184.1 x 194.9 mm`).
+- **Edition 2 — Standalone 30-Slot f-Block Tray (EN & TR):** Independent `562.0 x 130.0 mm` Lanthanides & Actinides module + 3-piece interlocking set (`F1`–`F3`, max `195.2 x 130.0 mm`).
+- **Edition 3 — Integrated 120-Slot Monolithic Chassis (EN & TR):** `670.0 x 458.0 mm` stepped full chassis with centered lower f-block wing + 11-piece brick-bonded interlocking set (`A1`–`C3`, max `194.9 x 194.9 mm`).
 
 ### Mechanical Engineering Highlights
 - **Seam-Isolated Split Architecture:** All split lines pass through the exact centerline of the `11.0 mm` pedestal channel (`5.5 mm` wall setback), preserving every pedestal wall intact and maintaining a uniform `6.0 mm` optical gap between seated caps.
@@ -61,10 +61,12 @@ Designed from a unified datum system for support-free FDM printing on standard *
 ### Genel Bakış
 Her elementin yüksekliğinin atom yarıçapıyla fiziksel olarak orantılı olduğu (`10.0 mm` Hidrojen – `30.0 mm` Fransiyum), **200 x 200 mm** yazıcı tablalarına tam uyumlu, desteksiz basılabilen modüler 3D Periyodik Tablo sistemi.
 
-### Paket İçeriği (140 Adet %100 Watertight STL)
+### Paket İçeriği (172 Adet %100 Watertight STL — 3 Farklı Zemin Sürümü)
 - **118 Element Kapağı (`001_H` – `118_Og`)** + **4 Lantanit / Aktinit Yer Tutucu (`La-Lu`, `Ac-Lr`, `*`, `**`)**: `30.0 x 40.0 x 8.0 mm`, `R 2.5 mm` köşe, `1.0 mm` girintili Arial Bold tipografi (`Z = 0` yüzüstü baskıya hazır).
-- **Türkçe (`PERİYODİK TABLO`) ve İngilizce (`PERIODIC TABLE`) Zeminler:** Tek parça (`670.0 x 344.0 mm`) ve 8 parçalı kırlangıç kuyruğu sıkı geçmeli (`A1`–`B4`, en büyük parça `184.1 x 194.9 mm`) versiyonlar.
-- **Sıfır Destek:** Tüm kapaklar ve zemin parçaları desteksiz basılır. `A1`–`A3` parçalarında `Z = 2.60 mm` seviyesinde filament değişimi ile başlık kontrast renkte basılabilir.
+- **Sürüm 1 — Kompakt 90 Gözlü Ana Zemin (TR & EN):** `670.0 x 344.0 mm` tek parça + 8 parçalı geçmeli set (`A1`–`B4`).
+- **Sürüm 2 — Bağımsız 30 Gözlü Lantanit/Aktinit Modülü (TR & EN):** `562.0 x 130.0 mm` tek parça + 3 parçalı geçmeli set (`F1`–`F3`, maks. `195.2 x 130.0 mm`).
+- **Sürüm 3 — Ana Zemine Entegre 120 Gözlü Tam Şasi (TR & EN):** `670.0 x 458.0 mm` basamaklı tek gövde + 11 parçalı tuğla örgülü geçmeli set (`A1`–`C3`, maks. `194.9 x 194.9 mm`).
+- **Sıfır Destek:** Tüm kapaklar ve zemin parçaları desteksiz basılır.
 ```
 
 ---

@@ -53,3 +53,22 @@ Kesim düzlemleri `X = 155.0, 335.0, 515.0 mm` (`4 + 5 + 5 + 4` sütun) ve `Y = 
 2. Önce üst grubu (`A1` → `A2` → `A3` → `A4`) ve alt grubu (`B1` → `B2` → `B3` → `B4`) kendi içinde düz bir masada dikey bastırarak kilitleyin.
 3. Üst bloğu `Y = 195.0 mm` yatay kırlangıç kuyruğu hattından alt bloğa geçirin.
 4. `docs/ELEMENT_HEIGHTS_AND_SPECS.csv` tablosunu referans alarak 90 element kapağını ilgili yükseltilere yerleştirin.
+
+---
+
+## 4. Lantanit ve Aktinit Sürümleri (Sürüm 2 ve Sürüm 3)
+
+### Sürüm 2 — Bağımsız 30 Gözlü f-Bloğu Tablası (`562.0 × 130.0 mm`)
+- **Klasör:** `stl/fblock_standalone_tr/` (ve `fblock_standalone_en/`)
+- **3 Parçalı Sıkı Geçmeli Sistem (`<= 200 × 200 mm`):**
+  - `F1` (`La–Pm`, `Ac–Np`): `195.2 × 130.0 × 23.2 mm` (Sağ Male)
+  - `F2` (`Sm–Dy`, `Pu–Cf`): `184.1 × 130.0 × 22.3 mm` (Sol Female, Sağ Male)
+  - `F3` (`Ho–Lu`, `Es–Lr`): `190.9 × 130.0 × 21.8 mm` (Sol Female)
+- **Çift renk ipucu:** `Z = 2.60 mm` seviyesinde filament değiştirerek üstteki `LANTANİTLER (57-71) · AKTİNİTLER (89-103)` başlığını kontrast renkte basabilirsiniz.
+
+### Sürüm 3 — Ana Zemine Entegre 120 Gözlü Tam Şasi (`670.0 × 458.0 mm`)
+- **Klasör:** `stl/base_integrated_tr/` (ve `base_integrated_en/`)
+- **11 Parçalı Tuğla Örgülü Geçmeli Sistem (`<= 200 × 200 mm`):**
+  - `A1`–`A4` ve `B1`–`B4` ana `670 × 344 mm` şasiyi oluşturur (`B1`–`B4` alt kenarında `C` sırası için Female yuvalar bulunur).
+  - `C1` (`194.9 × 118.2 mm`, Üst Male / Sağ Female), `C2` (`188.4 × 118.2 mm`, Üst-Sol-Sağ kilit taşı Male) ve `C3` (`194.9 × 118.2 mm`, Üst Male / Sol Female) parçaları `B1|B2`, `B2|B3` ve `B3|B4` dikey ek yerlerini çapraz köprüleyerek tüm tabloyu tek parça rijitliğinde kilitler.
+  - Lantanit ve Aktinit yükseklikleri için `docs/FBLOCK_HEIGHTS_AND_SPECS.csv` dosyasını referans alabilirsiniz (`21.2 – 23.1 mm`).
